@@ -1,1 +1,2 @@
-Welcome to the bf2mods wiki!
+All current mods, updated weekly.
+www.twitch.tv/ddmankiller
